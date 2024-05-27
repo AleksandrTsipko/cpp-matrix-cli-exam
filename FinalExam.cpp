@@ -9,20 +9,31 @@
 #include <cassert>
 
 using namespace std;
+
+//Global variables
+const int MAX_ROW = 5;
+const int MAX_COL = 3;
+double matrix[MAX_ROW][MAX_COL];
+
+//Prototypes
+void EnterData(double matrix[][MAX_COL], const int MAX_ROW);
+
+
 /**
 * Driver of the code
 * @return Returns 0
 */
 int main()
 {
-    cout << "\n1) Enter data in matrix"
-        << "\n2) Sum of all negative numbers"
-        << "\n3) Show data in matrix"
-        << "\n4) Exit"
-        << "\nEnter choice:";
-    int choice;
+    int choice; 
     do 
     {
+        cout << "\n1) Enter data in matrix"
+            << "\n2) Sum of all negative numbers"
+            << "\n3) Show data in matrix"
+            << "\n4) Exit"
+            << "\nEnter choice:";
+        cin >> choice;
         switch (choice) 
         {
         case 1:
@@ -35,9 +46,19 @@ int main()
             cout << "\nThe exit from the program was completed";
             break;
         default:
-            cout << "\Invalid choice, try again";
+            cout << "\nInvalid choice, try again";
             break;
         }
     } while (choice != 4);
+}
+
+/**
+* Function asks user to fill the matrix
+* @param matrix The matrix which will be filled
+* @param MAX_ROW Maximum number of rows
+*/
+void EnterData(double matrix[][MAX_COL], const int MAX_ROW) 
+{
+    
 }
 
