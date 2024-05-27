@@ -38,13 +38,16 @@ int main()
         switch (choice) 
         {
         case 1:
+            EnterData(matrix, MAX_ROW);
             break;
         case 2:
+            cout << "\nSum: " << SumOfNeg(matrix, MAX_ROW);
             break;
         case 3:
+            ShowData(matrix, MAX_ROW);
             break;
         case 4:
-            cout << "\nThe exit from the program was completed";
+            cout << "\nThe exit from the program was completed\nBye";
             break;
         default:
             cout << "\nInvalid choice, try again";
