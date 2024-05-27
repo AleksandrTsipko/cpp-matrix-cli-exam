@@ -18,7 +18,7 @@ double matrix[MAX_ROW][MAX_COL];
 //Prototypes
 void EnterData(double matrix[][MAX_COL], const int MAX_ROW);
 double SumOfNeg(const double matrix[][MAX_COL], const int MAX_ROW);
-
+void ShowData(const double matrix[][MAX_COL], const int MAX_ROW);
 
 /**
 * Driver of the code
@@ -51,6 +51,7 @@ int main()
             break;
         }
     }while (choice != 4);
+    return 0;
 }
 
 /**
@@ -94,4 +95,23 @@ double SumOfNeg(const double matrix[][MAX_COL], const int MAX_ROW)
     }
     return sum;
 }
+/**
+* Function shows the data stored in matrix
+* @param matrix The matrix
+* @param MAX_ROW Maximum number of rows
+*/
+void ShowData(const double matrix[][MAX_COL], const int MAX_ROW) 
+{
+    cout << "\nMatrix Data\n";
+    for (int i = 0; i < MAX_ROW; i++) 
+    {
+        for (int j = 0; j < MAX_COL; j++) 
+        {
+            cout << matrix[i][j] << " ";
+        }
+        cout << endl;
+    }
+}
+
+
 
