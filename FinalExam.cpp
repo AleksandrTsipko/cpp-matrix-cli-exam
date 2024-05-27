@@ -19,6 +19,7 @@ double matrix[MAX_ROW][MAX_COL];
 void EnterData(double matrix[][MAX_COL], const int MAX_ROW);
 double SumOfNeg(const double matrix[][MAX_COL], const int MAX_ROW);
 void ShowData(const double matrix[][MAX_COL], const int MAX_ROW);
+int CountElementsTwoPointFive(const double matrix[][MAX_COL], const int MAX_ROW);
 
 
 /**
@@ -49,7 +50,7 @@ int main()
             ShowData(matrix, MAX_ROW);
             break;
         case 4:
-
+            cout << "\nNumber of 2.5 elements: " << CountElementsTwoPointFive(matrix, MAX_ROW);
             break;
         case 5:
             cout << "\nThe exit from the program was completed\nBye";
@@ -119,6 +120,28 @@ void ShowData(const double matrix[][MAX_COL], const int MAX_ROW)
         }
         cout << endl;
     }
+}
+
+/**
+* Function counts how many elements are in matrix with value 2.5
+* @param matrix The matrix
+* @param MAX_ROW Maximum number of rows
+* @return Returns how many elements are in matrix with value 2.5
+*/
+int CountElementsTwoPointFive(const double matrix[][MAX_COL], const int MAX_ROW) 
+{
+    int count = 0;
+    for (int i = 0; i < MAX_ROW; i++) 
+    {
+        for (int j = 0; j < MAX_COL; j++) 
+        {
+            if (matrix[i][j] == 2.5) 
+            {
+                count++;
+            }
+        }
+    }
+    return count;
 }
 
 
