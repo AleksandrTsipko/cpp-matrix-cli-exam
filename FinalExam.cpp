@@ -17,6 +17,7 @@ double matrix[MAX_ROW][MAX_COL];
 
 //Prototypes
 void EnterData(double matrix[][MAX_COL], const int MAX_ROW);
+double SumOfNeg(const double matrix[][MAX_COL], const int MAX_ROW);
 
 
 /**
@@ -49,7 +50,7 @@ int main()
             cout << "\nInvalid choice, try again";
             break;
         }
-    } while (choice != 4);
+    }while (choice != 4);
 }
 
 /**
@@ -70,5 +71,27 @@ void EnterData(double matrix[][MAX_COL], const int MAX_ROW)
             } while (matrix[i][j] < -1.5 or matrix[i][j] > 3.5);
         }
     }
+}
+
+/**
+* Function returns sum of negative numbers in matrix
+* @param matrix The matrix 
+* @param MAX_ROW Maximum number of rows
+* @return Returns sum of negative numbers in matrix
+*/
+double SumOfNeg(const double matrix[][MAX_COL], const int MAX_ROW) 
+{
+    double sum = 0;
+    for (int i = 0; i < MAX_ROW; i++) 
+    {
+        for (int j = 0; j < MAX_COL; j++) 
+        {
+            if (matrix[i][j] < 0) 
+            {
+                sum = sum + matrix[i][j];
+            }
+        }
+    }
+    return sum;
 }
 
