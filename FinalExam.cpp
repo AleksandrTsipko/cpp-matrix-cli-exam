@@ -70,6 +70,7 @@ int main()
 */
 void EnterData(double matrix[][MAX_COL], const int MAX_ROW) 
 {
+    assert(MAX_ROW > 0);
     for (int i = 0; i < MAX_ROW; i++) 
     {
         for (int j = 0; j < MAX_COL; j++) 
@@ -91,6 +92,7 @@ void EnterData(double matrix[][MAX_COL], const int MAX_ROW)
 */
 double SumOfNeg(const double matrix[][MAX_COL], const int MAX_ROW) 
 {
+    assert(MAX_ROW > 0);
     double sum = 0;
     for (int i = 0; i < MAX_ROW; i++) 
     {
@@ -111,6 +113,7 @@ double SumOfNeg(const double matrix[][MAX_COL], const int MAX_ROW)
 */
 void ShowData(const double matrix[][MAX_COL], const int MAX_ROW) 
 {
+    assert(MAX_ROW > 0);
     cout << "\nMatrix Data\n";
     for (int i = 0; i < MAX_ROW; i++) 
     {
@@ -130,6 +133,7 @@ void ShowData(const double matrix[][MAX_COL], const int MAX_ROW)
 */
 int CountElementsTwoPointFive(const double matrix[][MAX_COL], const int MAX_ROW) 
 {
+    assert(MAX_ROW > 0);
     int count = 0;
     for (int i = 0; i < MAX_ROW; i++) 
     {
