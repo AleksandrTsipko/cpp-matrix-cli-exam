@@ -20,6 +20,7 @@ void EnterData(double matrix[][MAX_COL], const int MAX_ROW);
 double SumOfNeg(const double matrix[][MAX_COL], const int MAX_ROW);
 void ShowData(const double matrix[][MAX_COL], const int MAX_ROW);
 
+
 /**
 * Driver of the code
 * @return Returns 0
@@ -32,7 +33,8 @@ int main()
         cout << "\n1) Enter data in matrix"
             << "\n2) Sum of all negative numbers"
             << "\n3) Show data in matrix"
-            << "\n4) Exit"
+            << "\n4) Count the number of elements with the value 2.5"
+            << "\n5) Exit"
             << "\nEnter choice:";
         cin >> choice;
         switch (choice) 
@@ -47,13 +49,16 @@ int main()
             ShowData(matrix, MAX_ROW);
             break;
         case 4:
+
+            break;
+        case 5:
             cout << "\nThe exit from the program was completed\nBye";
             break;
         default:
             cout << "\nInvalid choice, try again";
             break;
         }
-    }while (choice != 4);
+    }while (choice != 5);
     return 0;
 }
 
