@@ -59,6 +59,16 @@ int main()
 */
 void EnterData(double matrix[][MAX_COL], const int MAX_ROW) 
 {
-    
+    for (int i = 0; i < MAX_ROW; i++) 
+    {
+        for (int j = 0; j < MAX_COL; j++) 
+        {
+            do 
+            {
+                cout << "\nEnter data for location " << " [" << i << "][" << j << "]: ";
+                cin >> matrix[i][j];
+            } while (matrix[i][j] < -1.5 or matrix[i][j] > 3.5);
+        }
+    }
 }
 
